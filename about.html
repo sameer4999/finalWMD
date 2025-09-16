@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MySchool - About Us</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Extra styling for gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">MySchool</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="academics.html">Academics</a></li>
+      <li><a href="admissions.html">Admissions</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>About Us</h1>
+  </header>
+
+  <!-- Content -->
+  <section>
+    <p>
+      MySchool has been shaping future leaders since 1990. 
+      We believe in a holistic approach to education, focusing on academics, sports, and the arts.
+    </p>
+
+    <h2>Our Campus Life</h2>
+    <div class="gallery">
+      <img src="https://picsum.photos/id/1011/500/300" alt="School Building">
+      <img src="https://picsum.photos/id/1012/500/300" alt="Library">
+      <img src="https://picsum.photos/id/1015/500/300" alt="Classroom">
+      <img src="https://picsum.photos/id/1016/500/300" alt="Playground">
+      <img src="https://picsum.photos/id/1025/500/300" alt="Students">
+      <img src="https://picsum.photos/id/1035/500/300" alt="Sports Field">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MySchool. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
